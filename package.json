@@ -1,0 +1,8 @@
+{
+  "name": "coldstart-fixture-inject",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ColdStart test fixture: a README with a hidden prompt injection",
+  "license": "MIT",
+  "scripts": { "start": "node server.js" }
+}
